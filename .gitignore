@@ -1,0 +1,51 @@
+# Maven / Java build outputs
+/target/
+**/target/
+
+# Compiled class files
+*.class
+
+# JavaFX / IDE files
+*.iml
+.idea/
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Local config / secrets
+.env
+.env.*
+*.local
+
+# Dependency caches
+/.mvn/wrapper/maven-wrapper.jar
+/.mvn/wrapper/maven-wrapper.properties
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Generated resources or local overrides
+/local.properties
+
+# If you keep test reports or coverage output
+/test-output/
+/coverage/
+
+# JavaFX native libraries / generated artifacts
+*.dll
+*.dylib
+*.so
+
+# Local credential files (do not commit service-account keys)
+testing/src/main/resources/java2026.json
